@@ -40,3 +40,13 @@
 - `wc -l <file>` — число строк
 - `sort -u` — сортировка + уникальные
 - `cut -d: -f1` — вырезать поле (реже нужен, см. `awk`)
+
+## systemd / логи / nginx (кратко)
+- `systemctl status <service>` — состояние сервиса
+- `systemctl start|stop|restart <service>` — управление
+- `systemctl enable <service>` — автозапуск при загрузке
+- `journalctl -u <service>` — логи сервиса
+- `journalctl -f` — «хвост» логов в реальном времени
+- `tail -f /var/log/nginx/access.log` — следить за логом nginx
+- `nginx -t` — проверить конфиг nginx
+- `systemctl reload nginx` — применить конфиг без рестарта

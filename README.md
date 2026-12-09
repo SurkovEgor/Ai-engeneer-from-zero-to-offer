@@ -18,3 +18,12 @@
 - [ ] Фаза D — агенты
 - [ ] Фаза E — прод
 - [ ] Фаза F — capstone
+ 
+## Неделя 1 — терминал + Git
+- [x] Stepik «Введение в Linux», модули 1–2
+- [x] learngitbranching / GitHowTo, уровни 1–6
+- [x] 3 PR смержены
+- [x] `phase-a/linux-notes.md` — 6+ разделов
+- [x] `projects/similar-tickets/` — скелет
+- [x] `.gitignore`, `.editorconfig`
+- [x] Тег `week-1`
